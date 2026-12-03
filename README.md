@@ -180,3 +180,9 @@ Focused on Python automation, broker integration architecture, MT5/IBKR workflow
 **MIT License.** Source can be reviewed and tested independently.
 
 <sub>Financial risk disclaimer: trading can cause loss. This repository is a software engineering demonstration, not financial advice, investment research, or assurance that real-money risk can be controlled by this prototype.</sub>
+
+---
+
+### Contact & Collaboration
+
+**Telegram:** [@Mukhtiarali_99](https://t.me/Mukhtiarali_99)
